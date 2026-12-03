@@ -1,0 +1,23 @@
+{
+  "dividend_method": "trailing_12m",
+  "dividend_yield": 0.007633943916066816,
+  "fetch_time_utc": "2026-12-03T08:45:16.277972+00:00",
+  "package_versions": {
+    "volsurf": "0.1.0",
+    "yfinance": "1.8.0"
+  },
+  "rate_source": "FRED DTB3 2026-12-01",
+  "rate_tenor_days": 91,
+  "rate_value": 0.043015951556096534,
+  "row_counts": {
+    "calls": 4884,
+    "expiries": 28,
+    "puts": 4311,
+    "total": 9195
+  },
+  "snapshot_date": "2026-12-03",
+  "spot": 738.86,
+  "spot_source": "yfinance regularMarketPrice at fetch_time_utc (no quote timestamp exposed)",
+  "ticker": "SPY",
+  "trailing_12m_dividends": 5.662
+}
