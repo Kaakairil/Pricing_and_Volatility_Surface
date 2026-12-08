@@ -1,12 +1,12 @@
 ticker: SPY
-snapshot_date: '2026-12-07'
-fetch_time_utc: '2026-12-07T08:45:20.114030+00:00'
+snapshot_date: '2026-12-08'
+fetch_time_utc: '2026-12-08T08:45:17.717578+00:00'
 rate_series: DTB3
 rate_tenor_days: 91
-rate_value: 0.043015951556096534
-rate_source: FRED DTB3 2026-12-03
+rate_value: 0.04311843495344054
+rate_source: FRED DTB3 2026-12-04
 dividend_method: trailing_12m
-dividend_yield: 0.007746535917687222
+dividend_yield: 0.007820795114140189
 rate_sensitivity_bp:
 - -100
 - 100
